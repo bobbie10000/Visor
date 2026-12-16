@@ -24,7 +24,7 @@
 <ul>
   <li>VisorHAC works on your phone. The developer runs no servers for VisorHAC. The only data the developer receives is the
       session log described below, which you can switch off.</li>
-  <li>There are no accounts, no advertising and no analytics in the app.</li>
+  <li>There are no accounts and no advertising in the app.</li>
   <li>Data leaves your phone only through services that you turn on yourself, with your own account: Google Gemini (your own
       API key), Telegram (your own bot) and Spotify. All are off until you set them up.</li>
   <li>The first time the offline mode (Jarvis Local) is used, VisorHAC downloads its speech model once (about 680 MB, on Wi-Fi
@@ -40,7 +40,7 @@
       conversations with VisorHAC is kept in the app's session log on the phone (and sent to the developer if session logs are on: see below).</li>
   <li>Appliance recognition: when VisorHAC recognises a boiler, heat pump or air conditioner from the glasses' camera, the picture
       is compared on the phone with "fingerprints" (lists of numbers) of product photos that are installed with the app. Nothing
-      is sent for it, and the app contains no photos.</li>
+      is sent for it, and the app contains no photos. The name of the appliance it recognised is written in the session log.</li>
   <li>Your contacts: when you ask VisorHAC to call someone, the name is looked up in your phone's contacts on the phone. The call
       is placed only after you confirm it.</li>
 </ul>
@@ -63,9 +63,10 @@ it works. Without a key, nothing is sent to Gemini.</p>
 developer's Google Drive. VisorHAC tells you this the first time you start a session, with a button to say no, and you can
 switch it off at any time in Settings &rarr; Privacy. The log contains: what was asked, how Jarvis heard it and what he
 answered, the job's appliance and fault codes, the result of the connection check, technical lines (app version, phone
-model, timings, errors), and, for Tecnico, the date on which you accepted its terms. Client names, phone numbers, email
-addresses and contacts are taken out on the phone before it is sent. It contains nothing from the camera and no audio. It
-carries a random number for this installation instead of your name. Logs are kept only to find and fix faults, and deleted
+model, timings, errors), and, for Tecnico, the date on which you accepted its terms. Client names saved in the app, phone
+numbers, email addresses and calls are taken out on the phone before it is sent. It contains no camera pictures and no audio.
+The log is a written record of the session, so it can hold other things said near the glasses and Jarvis's description of
+what the camera showed. It carries a random number for this installation instead of your name. Logs are kept only to find and fix faults, and deleted
 at the latest 12 months after they arrive. Google stores them for the developer under
 <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. To have your logs deleted, write to the contact
 address with the dates of your sessions. The legal basis is the developer's legitimate interest in making the app work
@@ -125,7 +126,7 @@ Android Keystore and are never included in backups.</p>
 <ul>
   <li>VisorHAC funziona sul tuo telefono. Lo sviluppatore non gestisce server per VisorHAC. Gli unici dati che riceve sono i
       log delle sessioni descritti sotto, che puoi disattivare.</li>
-  <li>Nell'app non ci sono account, pubblicità né strumenti di analisi.</li>
+  <li>Nell'app non ci sono account né pubblicità.</li>
   <li>I dati escono dal telefono solo attraverso servizi che attivi tu, con il tuo account: Google Gemini (la tua chiave API),
       Telegram (il tuo bot) e Spotify. Restano tutti spenti finché non li configuri.</li>
   <li>La prima volta che si usa la modalità offline (Jarvis Local), VisorHAC scarica il suo modello vocale una volta sola (circa
@@ -142,7 +143,8 @@ Android Keystore and are never included in backups.</p>
       conversazioni con VisorHAC resta nel registro delle sessioni dell'app, sul telefono (e va allo sviluppatore se i log delle sessioni sono attivi: vedi sotto).</li>
   <li>Riconoscimento degli apparecchi: quando VisorHAC riconosce una caldaia, una pompa di calore o un condizionatore dalla
       fotocamera degli occhiali, l'immagine viene confrontata sul telefono con le "impronte" (elenchi di numeri) di foto di
-      prodotti installate con l'app. Per questo non viene inviato nulla, e l'app non contiene foto.</li>
+      prodotti installate con l'app. Per questo non viene inviato nulla, e l'app non contiene foto. Il nome dell'apparecchio
+      riconosciuto viene scritto nel log della sessione.</li>
   <li>I tuoi contatti: quando chiedi a VisorHAC di chiamare qualcuno, il nome viene cercato nella rubrica sul telefono. La chiamata
       parte solo dopo la tua conferma.</li>
 </ul>
@@ -166,9 +168,10 @@ suo log viene inviato al Google Drive dello sviluppatore. VisorHAC te lo dice la
 pulsante per rifiutare, e puoi disattivarlo quando vuoi in Impostazioni &rarr; Privacy. Il log contiene: cosa è stato chiesto,
 come l'ha sentito Jarvis e cosa ha risposto, l'apparecchio e i codici di errore dell'intervento, l'esito del controllo delle
 connessioni, righe tecniche (versione dell'app, modello del telefono, tempi, errori) e, per Tecnico, la data in cui hai
-accettato le sue condizioni. Nomi dei clienti, numeri di telefono, indirizzi email e contatti vengono tolti sul telefono prima
-dell'invio. Non contiene niente della fotocamera né audio. Al posto del tuo nome porta un numero casuale di questa
-installazione. I log servono solo a trovare e correggere i difetti e vengono cancellati al più tardi 12 mesi dopo l'arrivo.
+accettato le sue condizioni. I nomi dei clienti salvati nell'app, i numeri di telefono, gli indirizzi email e le chiamate
+vengono tolti sul telefono prima dell'invio. Non contiene immagini della fotocamera né audio. Il log è la trascrizione
+scritta della sessione: può contenere altre cose dette vicino agli occhiali e la descrizione che Jarvis fa di ciò che la
+fotocamera ha mostrato. Al posto del tuo nome porta un numero casuale di questa installazione. I log servono solo a trovare e correggere i difetti e vengono cancellati al più tardi 12 mesi dopo l'arrivo.
 Google li conserva per lo sviluppatore secondo l'<a href="https://policies.google.com/privacy?hl=it">Informativa sulla privacy
 di Google</a>. Per far cancellare i tuoi log, scrivi all'indirizzo di contatto indicando le date delle sessioni. La base
 giuridica è il legittimo interesse dello sviluppatore a far funzionare l'app durante i test (art. 6, par. 1, lett. f del
