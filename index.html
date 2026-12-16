@@ -12,17 +12,18 @@
 </style>
 </head>
 <body>
-<nav><a href="#en">English</a> <a href="#it">Italiano</a></nav>
+<nav><a href="#en">English</a> <a href="#it">Italiano</a> <a href="#terms-en">Tecnico terms</a> <a href="#terms-it">Condizioni Tecnico</a></nav>
 
 <section id="en">
 <h1>VisorHAC – Privacy Policy</h1>
-<p>Last updated: 13 December 2026</p>
+<p>Last updated: 16 December 2026</p>
 <p>VisorHAC is a voice assistant for HVAC engineers who wear smart glasses. It is published on Google Play as
 <strong>VisorHAC</strong>. Contact: <a href="mailto:bobbie100x@gmail.com">bobbie100x@gmail.com</a>.</p>
 
 <h2>In short</h2>
 <ul>
-  <li>VisorHAC works on your phone. The developer runs no servers for VisorHAC and receives none of your data.</li>
+  <li>VisorHAC works on your phone. The developer runs no servers for VisorHAC. The only data the developer receives is the
+      session log described below, which you can switch off.</li>
   <li>There are no accounts, no advertising and no analytics in the app.</li>
   <li>Data leaves your phone only through services that you turn on yourself, with your own account: Google Gemini (your own
       API key), Telegram (your own bot) and Spotify. All are off until you set them up.</li>
@@ -36,7 +37,10 @@
   <li>Your jobs, End of Day reports, notes, profile text and settings.</li>
   <li>The fault-code database and its Italian text, which are installed with the app.</li>
   <li>Speech recognition for the offline mode (Jarvis Local): your voice is turned into text on the phone, without the internet. The text of your
-      conversations with VisorHAC is kept in the app's session log on the phone.</li>
+      conversations with VisorHAC is kept in the app's session log on the phone (and sent to the developer if session logs are on: see below).</li>
+  <li>Appliance recognition: when VisorHAC recognises a boiler, heat pump or air conditioner from the glasses' camera, the picture
+      is compared on the phone with "fingerprints" (lists of numbers) of product photos that are installed with the app. Nothing
+      is sent for it, and the app contains no photos.</li>
   <li>Your contacts: when you ask VisorHAC to call someone, the name is looked up in your phone's contacts on the phone. The call
       is placed only after you confirm it.</li>
 </ul>
@@ -46,12 +50,26 @@
 <p>If you enter your own Gemini API key in Settings, the Tecnico mode sends the following directly from your phone to Google's
 Gemini API, under your own Google account: your voice, images from the glasses' camera, the conversation, and what VisorHAC
 needs to answer (fault-code entries, the details of the current job, the profile text you typed, and the phone number of a
-contact you asked to call, so that VisorHAC can read it back to you). The developer never sees this data. Google's
+contact you asked to call, so that VisorHAC can read it back to you). The developer does not see this data, except the text
+that the session log records if session logs are on (see below). Google's
 <a href="https://policies.google.com/privacy">Privacy Policy</a> and the
 <a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms</a> apply. Under those terms, Google may use content
 sent with a free-of-charge key to improve its products; use a key with billing enabled if you don't want that. Your key is
 stored only on your phone, encrypted. When you save a key, VisorHAC sends one request to Google with it, only to check that
 it works. Without a key, nothing is sent to Gemini.</p>
+
+<h3>Session logs to the developer (on until you switch them off)</h3>
+<p>VisorHAC is in testing. So that the developer can fix what goes wrong, at the end of each session its log is sent to the
+developer's Google Drive. VisorHAC tells you this the first time you start a session, with a button to say no, and you can
+switch it off at any time in Settings &rarr; Privacy. The log contains: what was asked, how Jarvis heard it and what he
+answered, the job's appliance and fault codes, the result of the connection check, technical lines (app version, phone
+model, timings, errors), and, for Tecnico, the date on which you accepted its terms. Client names, phone numbers, email
+addresses and contacts are taken out on the phone before it is sent. It contains nothing from the camera and no audio. It
+carries a random number for this installation instead of your name. Logs are kept only to find and fix faults, and deleted
+at the latest 12 months after they arrive. Google stores them for the developer under
+<a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. To have your logs deleted, write to the contact
+address with the dates of your sessions. The legal basis is the developer's legitimate interest in making the app work
+during testing (GDPR article 6(1)(f)); you can object at any time by switching session logs off.</p>
 
 <h3>Telegram, with your own bot (optional)</h3>
 <p>If you link your own Telegram bot, the messages and photos you send to it, and VisorHAC's replies, pass through Telegram's
@@ -78,18 +96,19 @@ the glasses only.</p>
   <li><strong>Nearby devices (Bluetooth and Wi-Fi):</strong> to find and connect to the glasses. VisorHAC does not use your location.</li>
   <li><strong>Notifications:</strong> to show that a session or the Telegram chat is running.</li>
   <li><strong>Contacts and phone:</strong> to call a contact you name, after you confirm.</li>
-  <li><strong>Internet:</strong> for the one-time download of the speech model, and for Gemini and Telegram if you turn them on.</li>
+  <li><strong>Internet:</strong> for the one-time download of the speech model, for session logs (unless you switch them off), and for Gemini and Telegram if you turn them on.</li>
 </ul>
 
 <h2>Keeping and deleting data</h2>
-<p>Everything VisorHAC keeps is on your phone. To delete it, clear the app's storage in Android's settings or uninstall the app.
-Data you sent to Google or Telegram under your own accounts is managed in those accounts.</p>
+<p>Everything VisorHAC keeps is on your phone, apart from the session logs sent to the developer (above). To delete what is
+on the phone, clear the app's storage in Android's settings or uninstall the app. Data you sent to Google or Telegram under
+your own accounts is managed in those accounts.</p>
 
 <h2>Children</h2>
 <p>VisorHAC is a work tool for adult professionals and is not meant for children.</p>
 
 <h2>Security</h2>
-<p>Connections to Google and Telegram are encrypted (HTTPS/TLS). Keys and tokens you enter are stored encrypted with the
+<p>Connections to Google (Gemini and the session logs) and Telegram are encrypted (HTTPS/TLS). Keys and tokens you enter are stored encrypted with the
 Android Keystore and are never included in backups.</p>
 
 <h2>Changes</h2>
@@ -98,13 +117,14 @@ Android Keystore and are never included in backups.</p>
 
 <section id="it" class="lang" lang="it">
 <h1>VisorHAC – Informativa sulla privacy</h1>
-<p>Ultimo aggiornamento: 13 dicembre 2026</p>
+<p>Ultimo aggiornamento: 16 dicembre 2026</p>
 <p>VisorHAC è un assistente vocale per tecnici HVAC che indossano occhiali smart. È pubblicato su Google Play come
 <strong>VisorHAC</strong>. Contatto: <a href="mailto:bobbie100x@gmail.com">bobbie100x@gmail.com</a>.</p>
 
 <h2>In breve</h2>
 <ul>
-  <li>VisorHAC funziona sul tuo telefono. Lo sviluppatore non gestisce server per VisorHAC e non riceve nessuno dei tuoi dati.</li>
+  <li>VisorHAC funziona sul tuo telefono. Lo sviluppatore non gestisce server per VisorHAC. Gli unici dati che riceve sono i
+      log delle sessioni descritti sotto, che puoi disattivare.</li>
   <li>Nell'app non ci sono account, pubblicità né strumenti di analisi.</li>
   <li>I dati escono dal telefono solo attraverso servizi che attivi tu, con il tuo account: Google Gemini (la tua chiave API),
       Telegram (il tuo bot) e Spotify. Restano tutti spenti finché non li configuri.</li>
@@ -119,7 +139,10 @@ Android Keystore and are never included in backups.</p>
   <li>I tuoi interventi, i report di fine giornata, le note, il testo del profilo e le impostazioni.</li>
   <li>Il database dei codici di errore e il suo testo in italiano, installati con l'app.</li>
   <li>Il riconoscimento vocale della modalità offline (Jarvis Local): la voce viene trasformata in testo sul telefono, senza internet. Il testo delle
-      conversazioni con VisorHAC resta nel registro delle sessioni dell'app, sul telefono.</li>
+      conversazioni con VisorHAC resta nel registro delle sessioni dell'app, sul telefono (e va allo sviluppatore se i log delle sessioni sono attivi: vedi sotto).</li>
+  <li>Riconoscimento degli apparecchi: quando VisorHAC riconosce una caldaia, una pompa di calore o un condizionatore dalla
+      fotocamera degli occhiali, l'immagine viene confrontata sul telefono con le "impronte" (elenchi di numeri) di foto di
+      prodotti installate con l'app. Per questo non viene inviato nulla, e l'app non contiene foto.</li>
   <li>I tuoi contatti: quando chiedi a VisorHAC di chiamare qualcuno, il nome viene cercato nella rubrica sul telefono. La chiamata
       parte solo dopo la tua conferma.</li>
 </ul>
@@ -129,12 +152,27 @@ Android Keystore and are never included in backups.</p>
 <p>Se inserisci la tua chiave API Gemini nelle Impostazioni, la modalità Tecnico invia direttamente dal telefono all'API Gemini
 di Google, con il tuo account Google: la tua voce, le immagini della fotocamera degli occhiali, la conversazione e ciò che serve
 a VisorHAC per rispondere (voci del database dei codici, dettagli dell'intervento in corso, il testo del profilo che hai scritto e il numero di
-un contatto che hai chiesto di chiamare, perché VisorHAC possa rileggertelo). Lo sviluppatore non vede mai questi dati. Valgono
+un contatto che hai chiesto di chiamare, perché VisorHAC possa rileggertelo). Lo sviluppatore non vede questi dati, tranne il
+testo registrato nel log della sessione se i log delle sessioni sono attivi (vedi sotto). Valgono
 l'<a href="https://policies.google.com/privacy?hl=it">Informativa sulla privacy di Google</a> e i
 <a href="https://ai.google.dev/gemini-api/terms">Termini aggiuntivi dell'API Gemini</a>. In base a questi termini, Google può
 usare i contenuti inviati con una chiave gratuita per migliorare i propri prodotti; se non lo desideri, usa una chiave con
 fatturazione attiva. La chiave è salvata solo sul telefono, cifrata. Quando salvi una chiave, VisorHAC invia una sola richiesta
 a Google con quella chiave, solo per verificare che funzioni. Senza chiave, nulla viene inviato a Gemini.</p>
+
+<h3>Log delle sessioni allo sviluppatore (attivi finché non li disattivi)</h3>
+<p>VisorHAC è in fase di test. Perché lo sviluppatore possa correggere quello che non funziona, alla fine di ogni sessione il
+suo log viene inviato al Google Drive dello sviluppatore. VisorHAC te lo dice la prima volta che avvii una sessione, con un
+pulsante per rifiutare, e puoi disattivarlo quando vuoi in Impostazioni &rarr; Privacy. Il log contiene: cosa è stato chiesto,
+come l'ha sentito Jarvis e cosa ha risposto, l'apparecchio e i codici di errore dell'intervento, l'esito del controllo delle
+connessioni, righe tecniche (versione dell'app, modello del telefono, tempi, errori) e, per Tecnico, la data in cui hai
+accettato le sue condizioni. Nomi dei clienti, numeri di telefono, indirizzi email e contatti vengono tolti sul telefono prima
+dell'invio. Non contiene niente della fotocamera né audio. Al posto del tuo nome porta un numero casuale di questa
+installazione. I log servono solo a trovare e correggere i difetti e vengono cancellati al più tardi 12 mesi dopo l'arrivo.
+Google li conserva per lo sviluppatore secondo l'<a href="https://policies.google.com/privacy?hl=it">Informativa sulla privacy
+di Google</a>. Per far cancellare i tuoi log, scrivi all'indirizzo di contatto indicando le date delle sessioni. La base
+giuridica è il legittimo interesse dello sviluppatore a far funzionare l'app durante i test (art. 6, par. 1, lett. f del
+GDPR); puoi opporti in qualsiasi momento disattivando i log delle sessioni.</p>
 
 <h3>Telegram, con il tuo bot (facoltativo)</h3>
 <p>Se colleghi il tuo bot Telegram, i messaggi e le foto che gli invii e le risposte di VisorHAC passano dai server di Telegram.
@@ -161,22 +199,47 @@ occhiali.</p>
   <li><strong>Dispositivi nelle vicinanze (Bluetooth e Wi-Fi):</strong> per trovare gli occhiali e collegarsi. VisorHAC non usa la tua posizione.</li>
   <li><strong>Notifiche:</strong> per mostrare che una sessione o la chat Telegram è attiva.</li>
   <li><strong>Contatti e telefono:</strong> per chiamare un contatto che nomini, dopo la tua conferma.</li>
-  <li><strong>Internet:</strong> per scaricare una volta il modello vocale, e per Gemini e Telegram se li attivi.</li>
+  <li><strong>Internet:</strong> per scaricare una volta il modello vocale, per i log delle sessioni (se non li disattivi), e per Gemini e Telegram se li attivi.</li>
 </ul>
 
 <h2>Conservazione e cancellazione</h2>
-<p>Tutto ciò che VisorHAC conserva è sul telefono. Per cancellarlo, svuota i dati dell'app nelle impostazioni di Android o
+<p>Tutto ciò che VisorHAC conserva è sul telefono, tranne i log delle sessioni inviati allo sviluppatore (sopra). Per cancellare
+quello che è sul telefono, svuota i dati dell'app nelle impostazioni di Android o
 disinstalla l'app. I dati inviati a Google o a Telegram con i tuoi account si gestiscono in quegli account.</p>
 
 <h2>Minori</h2>
 <p>VisorHAC è uno strumento di lavoro per professionisti adulti e non è pensato per i minori.</p>
 
 <h2>Sicurezza</h2>
-<p>I collegamenti con Google e Telegram sono cifrati (HTTPS/TLS). Le chiavi e i token che inserisci sono salvati cifrati con
+<p>I collegamenti con Google (Gemini e i log delle sessioni) e Telegram sono cifrati (HTTPS/TLS). Le chiavi e i token che inserisci sono salvati cifrati con
 l'Android Keystore e non finiscono mai nei backup.</p>
 
 <h2>Modifiche</h2>
 <p>Se questa informativa cambia, questa pagina viene aggiornata e cambia la data in alto.</p>
+</section>
+
+<section id="terms-en" class="lang">
+<h1>Tecnico: terms of use</h1>
+<p>The same terms VisorHAC shows, and asks you to accept, the first time you press Tecnico.</p>
+<p>Tecnico is a support tool for professionals who install and service heating, air-conditioning, refrigeration and gas systems. Read and accept these terms before using it.</p>
+<p>1. Who may use it. Tecnico is only for engineers who hold the qualifications the law requires for the work they do (for example the technical and professional requirements of Italian Ministerial Decree 37/2008, F-gas certification, gas registration or the equivalent qualifications in their country). It is not meant for private users.</p>
+<p>2. What it gives you. Its information (fault codes, causes, steps, values) is a summary drawn from manufacturers' documentation and from an artificial-intelligence assistant. It may be incomplete, out of date or wrong, and it does not replace the manufacturer's instructions, technical standards or your own professional judgement.</p>
+<p>3. Your responsibility. You decide whether and how to carry out each job. Before acting you check the information against the manufacturer's instructions and the applicable rules, and you follow the safety procedures (gas, electricity, refrigerants, hot water, flue gases). You take full responsibility for the work you carry out, including making sure you are qualified to do it.</p>
+<p>4. Limitation of liability. To the fullest extent the law allows, the developer of VisorHAC is not liable for any harm to people, property or installations arising from the use of information given by Tecnico, nor for harm arising from work done without the required qualifications. This does not limit liability for wilful misconduct or gross negligence, or in other cases where the law does not allow liability to be excluded or limited.</p>
+<p>5. Indemnity. You agree to hold the developer harmless against claims by third parties arising from work you carry out, or from work carried out without the required qualifications.</p>
+<p>6. Record. Your acceptance, with its date, time and app version, is kept on this phone and written into the log of every Tecnico session.</p>
+</section>
+
+<section id="terms-it" class="lang">
+<h1>Tecnico: condizioni d'uso</h1>
+<p>Le stesse condizioni che VisorHAC mostra, e chiede di accettare, la prima volta che premi Tecnico.</p>
+<p>Tecnico è uno strumento di supporto per professionisti dell'installazione e della manutenzione di impianti termici, di climatizzazione, di refrigerazione e del gas. Prima di usarlo leggi e accetta queste condizioni.</p>
+<p>1. Chi può usarlo. Tecnico è riservato ai tecnici in possesso delle abilitazioni richieste dalla legge per gli interventi che eseguono (per esempio i requisiti tecnico-professionali del D.M. 37/2008, la certificazione F-gas o le qualifiche equivalenti del proprio paese). Non è destinato agli utenti privati.</p>
+<p>2. Cosa ti dà. Le informazioni (codici di errore, cause, passi, valori) sono indicazioni sintetiche ricavate dalla documentazione dei produttori e da un assistente basato sull'intelligenza artificiale. Possono essere incomplete, non aggiornate o errate e non sostituiscono le istruzioni del produttore, le norme tecniche né la tua valutazione professionale.</p>
+<p>3. La tua responsabilità. Decidi tu se e come eseguire ogni intervento. Prima di agire verifichi le informazioni con le istruzioni del produttore e le norme applicabili e applichi le procedure di sicurezza (gas, elettricità, refrigeranti, acqua calda, fumi). Ti assumi ogni responsabilità per gli interventi che esegui, compresa la verifica di essere abilitato a eseguirli.</p>
+<p>4. Limitazione di responsabilità. Nei limiti massimi consentiti dalla legge, lo sviluppatore di VisorHAC non risponde di danni a persone, cose o impianti derivanti dall'uso delle informazioni fornite da Tecnico, né di danni derivanti da interventi eseguiti senza le abilitazioni richieste. Restano salvi i casi di dolo o colpa grave e gli altri casi in cui la legge non consente di escludere o limitare la responsabilità.</p>
+<p>5. Manleva. Ti impegni a tenere indenne lo sviluppatore da qualsiasi richiesta di terzi derivante da interventi eseguiti da te o eseguiti senza le abilitazioni richieste.</p>
+<p>6. Registrazione. La tua accettazione, con data, ora e versione dell'app, è salvata su questo telefono e riportata nel registro di ogni sessione Tecnico.</p>
 </section>
 </body>
 </html>
